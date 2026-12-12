@@ -1,0 +1,14 @@
+
+      <svg width="300" height="140" viewBox="0 0 300 140" xmlns="http://www.w3.org/2000/svg" role="img">
+          <style>
+            .donut-segment { fill: transparent; stroke-width: 20; }
+            text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; dominant-baseline: middle; fill: #c9d1d9; }
+          </style>
+          <rect width="100%" height="100%" fill="#0d1117" rx="12" stroke="#30363d"/>
+          <g transform="translate(70, 70) rotate(-90)">
+            <circle class="donut-segment" r="45" stroke="#F05138" stroke-dasharray="135.43405929625598 282.7433388230814" stroke-dashoffset="-0"/><circle class="donut-segment" r="45" stroke="#A97BFF" stroke-dasharray="40.14955411287755 282.7433388230814" stroke-dashoffset="-135.43405929625598"/><circle class="donut-segment" r="45" stroke="#3572A5" stroke-dasharray="37.88760740229291 282.7433388230814" stroke-dashoffset="-175.58361340913353"/><circle class="donut-segment" r="45" stroke="#3178c6" stroke-dasharray="31.384510609362035 282.7433388230814" stroke-dashoffset="-213.47122081142646"/><circle class="donut-segment" r="45" stroke="#f1e05a" stroke-dasharray="23.18495378349267 282.7433388230814" stroke-dashoffset="-244.8557314207885"/><circle class="donut-segment" r="45" stroke="#e34c26" stroke-dasharray="7.068583470577035 282.7433388230814" stroke-dashoffset="-268.04068520428115"/>
+          </g>
+          <g transform="translate(150, 21)">
+            <g transform="translate(0, 0)"><circle cx="5" cy="0" r="5" fill="#F05138"/><text x="15">Swift 47.9%</text></g><g transform="translate(0, 18)"><circle cx="5" cy="0" r="5" fill="#A97BFF"/><text x="15">Kotlin 14.2%</text></g><g transform="translate(0, 36)"><circle cx="5" cy="0" r="5" fill="#3572A5"/><text x="15">Python 13.4%</text></g><g transform="translate(0, 54)"><circle cx="5" cy="0" r="5" fill="#3178c6"/><text x="15">TypeScript 11.1%</text></g><g transform="translate(0, 72)"><circle cx="5" cy="0" r="5" fill="#f1e05a"/><text x="15">JavaScript 8.2%</text></g><g transform="translate(0, 90)"><circle cx="5" cy="0" r="5" fill="#e34c26"/><text x="15">HTML 2.5%</text></g>
+          </g>
+      </svg>

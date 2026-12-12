@@ -1,0 +1,10 @@
+
+      <svg width="300" height="140" viewBox="0 0 300 140" xmlns="http://www.w3.org/2000/svg" role="img">
+          <style>.title{font-size:14px;font-weight:600;fill:#c9d1d9} .legend-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;dominant-baseline:middle;fill:#c9d1d9}</style>
+          <rect width="100%" height="100%" fill="#0d1117" rx="12" stroke="#30363d"/>
+          <text x="16" y="28" class="title">Most Used Languages</text>
+          <rect x="16" y="45" height="10" width="268" rx="5" fill="#21262d"/>
+          <defs><clipPath id="colored-bar-clip"><rect x="16" y="45" height="10" width="260.764" rx="5"/></clipPath></defs>
+          <g clip-path="url(#colored-bar-clip)"><rect x="16" y="45" height="10" width="128.37199999999999" fill="#F05138"/><rect x="144.37199999999999" y="45" height="10" width="38.056" fill="#A97BFF"/><rect x="182.428" y="45" height="10" width="35.912" fill="#3572A5"/><rect x="218.34" y="45" height="10" width="29.748" fill="#3178c6"/><rect x="248.088" y="45" height="10" width="21.975999999999996" fill="#f1e05a"/><rect x="270.06399999999996" y="45" height="10" width="6.7" fill="#e34c26"/></g>
+          <g><g transform="translate(16, 75)"><circle r="5" fill="#F05138"/><text x="10" class="legend-text">Swift <tspan class="legend-percent">47.9%</tspan></text></g><g transform="translate(160, 75)"><circle r="5" fill="#A97BFF"/><text x="10" class="legend-text">Kotlin <tspan class="legend-percent">14.2%</tspan></text></g><g transform="translate(16, 95)"><circle r="5" fill="#3572A5"/><text x="10" class="legend-text">Python <tspan class="legend-percent">13.4%</tspan></text></g><g transform="translate(160, 95)"><circle r="5" fill="#3178c6"/><text x="10" class="legend-text">TypeScript <tspan class="legend-percent">11.1%</tspan></text></g><g transform="translate(16, 115)"><circle r="5" fill="#f1e05a"/><text x="10" class="legend-text">JavaScript <tspan class="legend-percent">8.2%</tspan></text></g><g transform="translate(160, 115)"><circle r="5" fill="#e34c26"/><text x="10" class="legend-text">HTML <tspan class="legend-percent">2.5%</tspan></text></g></g>
+      </svg>
